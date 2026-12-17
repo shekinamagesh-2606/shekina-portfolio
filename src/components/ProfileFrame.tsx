@@ -74,7 +74,7 @@ export function ProfileFrame({
               alt={`${PROFILE_DATA.name} profile portrait`}
               referrerPolicy="no-referrer"
               onError={() => setImageError(true)}
-              className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
+              className="h-full w-full object-cover object-top transition-transform duration-300 hover:scale-[1.02]"
             />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-6 text-center">
@@ -85,7 +85,7 @@ export function ProfileFrame({
                 {PROFILE_DATA.name}
               </span>
               <span className="text-xs text-slate-500 dark:text-slate-400">
-                Profile Image Placeholder
+                Profile Photo
               </span>
             </div>
           )}
@@ -93,7 +93,7 @@ export function ProfileFrame({
           {/* Bottom Subtle Caption Scrim */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/75 via-slate-950/25 to-transparent px-4 py-3">
             <p className="text-xs font-medium tracking-wide text-cyan-200">
-              {customPhoto ? 'Custom Photo Preview' : 'Profile Placeholder · Replaceable'}
+              {customPhoto ? 'Uploaded Photo Saved' : PROFILE_DATA.name}
             </p>
           </div>
         </div>
@@ -107,7 +107,7 @@ export function ProfileFrame({
             accept="image/*"
             onChange={handleFileChange}
             className="hidden"
-            aria-label="Upload profile photo preview"
+            aria-label="Upload profile photo"
           />
           <button
             type="button"
@@ -115,7 +115,7 @@ export function ProfileFrame({
             className="inline-flex cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:border-blue-500/50 hover:text-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 dark:border-cyan-500/25 dark:bg-[#0b162e] dark:text-slate-200 dark:hover:border-cyan-400/60 dark:hover:text-cyan-300"
           >
             <Camera className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{customPhoto ? 'Change Photo' : 'Preview Your Photo'}</span>
+            <span>{customPhoto ? 'Change Photo' : 'Upload New Photo'}</span>
           </button>
 
           {customPhoto && (

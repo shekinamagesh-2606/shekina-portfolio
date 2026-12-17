@@ -1,5 +1,3 @@
-import profilePlaceholderImg from '../assets/images/shekina_profile_placeholder_1797512031005.jpg';
-
 export type ViewId =
   | 'home'
   | 'about'
@@ -77,8 +75,7 @@ export const PROFILE_DATA = {
   },
   location: 'Tamil Nadu, India',
   linkedinUrl: 'https://www.linkedin.com/in/shekina-m-7a9178403/',
-  // Replace this image file or upload a custom photo directly from the profile frame preview control
-  profileImagePlaceholder: profilePlaceholderImg,
+  profileImagePlaceholder: `${import.meta.env.BASE_URL}images/shekina-profile.png`,
   resumePdfPath: `${import.meta.env.BASE_URL}Shekina_M_Resume.pdf`,
 };
 
