@@ -75,7 +75,7 @@ export const PROFILE_DATA = {
   },
   location: 'Tamil Nadu, India',
   linkedinUrl: 'https://www.linkedin.com/in/shekina-m-7a9178403/',
-  profileImagePlaceholder: `${import.meta.env.BASE_URL}images/shekina-profile.png`,
+  profileImage: `${import.meta.env.BASE_URL}images/shekina-profile.png`,
   resumePdfPath: `${import.meta.env.BASE_URL}Shekina_M_Resume.pdf`,
 };
 

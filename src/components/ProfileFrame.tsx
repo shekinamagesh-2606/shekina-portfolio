@@ -18,7 +18,7 @@ export function ProfileFrame({
   const [imageError, setImageError] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const activeSrc = customPhoto || PROFILE_DATA.profileImagePlaceholder;
+  const activeSrc = customPhoto || PROFILE_DATA.profileImage;
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
