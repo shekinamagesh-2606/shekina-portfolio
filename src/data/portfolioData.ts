@@ -41,14 +41,6 @@ export interface ProjectPlaceholderSlot {
   intendedStack: string;
 }
 
-export interface CertificationPlaceholderSlot {
-  id: string;
-  slotNumber: string;
-  title: string;
-  issuerHint: string;
-  description: string;
-}
-
 export const NAV_ITEMS: NavItem[] = [
   {id: 'home', label: 'Home'},
   {id: 'about', label: 'About'},
@@ -204,32 +196,5 @@ export const PROJECT_PLACEHOLDERS: ProjectPlaceholderSlot[] = [
     description:
       'Reserved space for future coursework builds, collaborative engineering assignments, and live deployed demonstrations.',
     intendedStack: 'Web Development · Engineering Lab',
-  },
-];
-
-export const CERTIFICATION_PLACEHOLDERS: CertificationPlaceholderSlot[] = [
-  {
-    id: 'cert-slot-1',
-    slotNumber: '01',
-    title: 'Certificate Slot 01 — Full Stack Development',
-    issuerHint: 'Reserved for Internship / Course Credential',
-    description:
-      'Placeholder ready to display verified completion certificates, credential IDs, and issue dates once uploaded.',
-  },
-  {
-    id: 'cert-slot-2',
-    slotNumber: '02',
-    title: 'Certificate Slot 02 — Programming Languages',
-    issuerHint: 'Reserved for C / C++ / Java Certification',
-    description:
-      'Placeholder ready to showcase programming fundamentals or technical assessment credentials as earned.',
-  },
-  {
-    id: 'cert-slot-3',
-    slotNumber: '03',
-    title: 'Certificate Slot 03 — Workshops & Seminars',
-    issuerHint: 'Reserved for Academic & Technical Events',
-    description:
-      'Placeholder ready for college symposiums, technical workshops, and productivity software credentials.',
   },
 ];
