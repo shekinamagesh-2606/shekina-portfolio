@@ -32,15 +32,6 @@ export interface EducationEntry {
   status: string;
 }
 
-export interface ProjectPlaceholderSlot {
-  id: string;
-  slotNumber: string;
-  title: string;
-  category: string;
-  description: string;
-  intendedStack: string;
-}
-
 export const NAV_ITEMS: NavItem[] = [
   {id: 'home', label: 'Home'},
   {id: 'about', label: 'About'},
@@ -168,33 +159,3 @@ export const INTERNSHIP_DATA = {
     'Collaborative software development etiquette in an industry setting',
   ],
 };
-
-export const PROJECT_PLACEHOLDERS: ProjectPlaceholderSlot[] = [
-  {
-    id: 'project-slot-1',
-    slotNumber: '01',
-    title: 'Project Slot 01 — Full Stack Web Application',
-    category: 'Placeholder · Ready for Update',
-    description:
-      'Reserved space for an upcoming full stack web project built during B.E. Computer Science and Engineering studies or internship practice.',
-    intendedStack: 'Frontend UI · Backend API · Database',
-  },
-  {
-    id: 'project-slot-2',
-    slotNumber: '02',
-    title: 'Project Slot 02 — Core Programming Build',
-    category: 'Placeholder · Ready for Update',
-    description:
-      'Reserved space for an upcoming C, C++, or Java software utility or academic mini-project with source repository and documentation.',
-    intendedStack: 'C / C++ / Java · Algorithms',
-  },
-  {
-    id: 'project-slot-3',
-    slotNumber: '03',
-    title: 'Project Slot 03 — Academic Capstone',
-    category: 'Placeholder · Ready for Update',
-    description:
-      'Reserved space for future coursework builds, collaborative engineering assignments, and live deployed demonstrations.',
-    intendedStack: 'Web Development · Engineering Lab',
-  },
-];

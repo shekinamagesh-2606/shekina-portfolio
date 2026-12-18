@@ -35,7 +35,7 @@ export function CertificationsView({onNavigate}: CertificationsViewProps) {
           <Award className="h-7 w-7" aria-hidden="true" />
         </div>
         <p className="max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg dark:text-slate-200">
-          No certificates added yet. Certificates will be updated here as I complete courses and training programs.
+          My certificates will be showcased here soon.
         </p>
       </div>
     </section>
